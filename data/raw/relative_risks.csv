@@ -1,0 +1,8 @@
+disease,disease_label,katzmarzyk_outcome,relative_risk,rr_low,rr_high,prevalence_group
+diabetes,Diabetes,Type 2 diabetes,1.17,1.11,1.23,all
+hypertension,Hypertension,Hypertension,1.06,1.03,1.09,all
+myocardial_infarction,Heart attack,Coronary heart disease,1.19,1.13,1.26,all
+other_ischemic,Other ischemic heart disease,Coronary heart disease,1.19,1.13,1.26,all
+stroke,Stroke,Stroke,1.19,1.09,1.28,all
+colon_cancer,Colon cancer,Colon cancer,1.11,1.03,1.19,all
+breast_cancer,Breast cancer,Breast cancer,1.09,1.03,1.15,women
