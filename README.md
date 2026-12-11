@@ -27,6 +27,7 @@
 3. **Population rates.** Calculated spending per 1,000 adults aged 40+ in each state.
 4. **Attributable fraction.** Used two inactivity scenarios to show how sensitive the result is.
 5. **Policy scenario.** Applied the WHO target of a 15% relative reduction in inactivity by 2030.
+6. **Dashboard.** Reshaped the results into three tables ([`src/prepare_dashboard_data.py`](src/prepare_dashboard_data.py)) and built an interactive dashboard in Tableau Public.
 
 ## Main results
 
@@ -38,11 +39,18 @@
 
 ![Spending attributable to physical inactivity by disease](reports/figures/attributable_by_disease.png)
 
+## Interactive dashboard
+
+**[Open the dashboard in Tableau Public](https://public.tableau.com/app/profile/jessica.salles.henrique/viz/physical-inactivity-sus-costs/Dashboard1)**
+
+It shows the spending trend, spending per 1,000 adults aged 40+ by state, spending by disease, and the amount linked to inactivity, with a filter to choose the inactivity scenario. The numbers match the notebook. The tables behind it, and what each column means, are in [`dashboard/`](dashboard/).
+
 ## What I learned
 
 - **Following an existing method** and explaining why my result differs from earlier estimates. Here the difference comes mainly from the inactivity measure used.
 - **Sensitivity analysis.** The inputs drive the result, so I show a range instead of a single number.
 - **Real versus nominal values.** Nominal spending more than doubled, while real spending grew about a third.
+- **Building a dashboard.** Choosing a chart for each question, and setting up the scenario filter so the two estimates are never added together.
 
 ## Limitations
 
@@ -55,13 +63,14 @@
 ```bash
 pip install -r requirements.txt
 python src/prepare_data.py
+python src/prepare_dashboard_data.py   # tables for the dashboard
 cd notebooks
 jupyter notebook analysis.ipynb
 ```
 
 ## Tools
 
-Python · pandas · matplotlib · seaborn · Jupyter
+Python · pandas · matplotlib · seaborn · Jupyter · Tableau Public
 
 ## Sources
 

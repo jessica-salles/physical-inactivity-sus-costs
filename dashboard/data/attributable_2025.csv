@@ -1,0 +1,15 @@
+scenario,disease,inactivity_pct,relative_risk,paf_pct,amount_2025_brl,attributable_brl,lower_spending_who_target_brl
+Main (inactivity of all adults),Diabetes,33.3,1.17,5.3577,128647210.95,6892532.3552,1033879.8533
+Main (inactivity of all adults),Hypertension,33.3,1.06,1.9589,15987759.43,313178.1343,46976.7201
+Main (inactivity of all adults),Heart attack,33.3,1.19,5.9505,1130819382.35,67289533.5346,10093430.0302
+Main (inactivity of all adults),Other ischemic heart disease,33.3,1.19,5.9505,1205090899.31,71709068.4392,10756360.2659
+Main (inactivity of all adults),Stroke,33.3,1.19,5.9505,367801809.53,21886087.719,3282913.1578
+Main (inactivity of all adults),Colon cancer,33.3,1.11,3.5336,219183100.5,7744978.4121,1161746.7618
+Main (inactivity of all adults),Breast cancer,39.7,1.09,3.4497,252074202.14,8695906.5031,1304385.9755
+Higher (inactivity of adults 40+),Diabetes,39.3148,1.17,6.2648,128647210.95,8059503.4807,1208925.5221
+Higher (inactivity of adults 40+),Hypertension,39.3148,1.06,2.3045,15987759.43,368442.4123,55266.3618
+Higher (inactivity of adults 40+),Heart attack,39.3148,1.19,6.9506,1130819382.35,78598935.5986,11789840.3398
+Higher (inactivity of adults 40+),Other ischemic heart disease,39.3148,1.19,6.9506,1205090899.31,83761265.0293,12564189.7544
+Higher (inactivity of adults 40+),Stroke,39.3148,1.19,6.9506,367801809.53,25564498.7975,3834674.8196
+Higher (inactivity of adults 40+),Colon cancer,39.3148,1.11,4.1454,219183100.5,9085926.5746,1362888.9862
+Higher (inactivity of adults 40+),Breast cancer,46.8708,1.09,4.0476,252074202.14,10203031.2493,1530454.6874
